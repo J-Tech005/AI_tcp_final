@@ -1,0 +1,16 @@
+,0
+apfd_alphabetical,0.5070392828403689
+apfdc_alphabetical,0.5072081637887463
+ttff_alphabetical,1.5987500000000001
+apfd_random_order,0.5082233785436663
+apfdc_random_order,0.510858599892835
+ttff_random_order,12.8825
+apfd_rf_prioritized,0.6867962292214691
+apfdc_rf_prioritized,0.6962761090277882
+ttff_rf_prioritized,4.11
+apfd_rf_cost_aware_prioritized,0.6012974197557149
+apfdc_rf_cost_aware_prioritized,0.772915892015703
+ttff_rf_cost_aware_prioritized,1.17
+apfd_lr_prioritized,0.67575105042892
+apfdc_lr_prioritized,0.6789472071189149
+ttff_lr_prioritized,4.4625

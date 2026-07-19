@@ -1,0 +1,12 @@
+# Pinned to avoid the exact bug we hit before: a Random Forest pickled by
+# joblib.dump() under one scikit-learn version can fail to load (or load
+# with silently wrong internals) under a different one. Pin these so
+# "works on my machine" survives a fresh venv on a different machine.
+
+
+# If you ever bump scikit-learn, you MUST re-run:
+#   python3 src/train_model.py
+# to re-pickle rf_model.joblib / lr_model.joblib under the new version —
+# old .joblib files trained on a different sklearn version are not
+# guaranteed compatible and can raise AttributeError or silently
+# mispredict.

@@ -1,0 +1,4 @@
+timestamp,filename,n_rows,has_labels
+2026-07-04T22:57:48,synthetic_test_fault_data.csv,2400,True
+2026-07-04T23:07:30,synthetic_test_fault_data_v2.csv,2400,True
+2026-07-06T11:44:01,synthetic_company_test_cases_5000.csv,5000,True
